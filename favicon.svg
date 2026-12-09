@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Theivaprakasham Hari">
+  <rect width="64" height="64" rx="16" fill="#102720"/>
+  <path d="M31 28 C23 11 7 10 8 22 C9 29 19 35 28 36 C16 35 11 43 17 50 C23 56 30 48 31 38 Z" fill="#d4e48b"/>
+  <path d="M33 28 C41 11 57 10 56 22 C55 29 45 35 36 36 C48 35 53 43 47 50 C41 56 34 48 33 38 Z" fill="#d4e48b"/>
+  <path d="M17 48 C22 54 28 49 30 42 C24 45 20 46 17 46 Z" fill="#b45e41"/>
+  <path d="M47 48 C42 54 36 49 34 42 C40 45 44 46 47 46 Z" fill="#b45e41"/>
+  <rect x="30.5" y="21" width="3" height="25" rx="1.5" fill="#f4f1e7"/>
+  <path d="M31 21 Q27 14 22 13 M33 21 Q37 14 42 13" stroke="#f4f1e7" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

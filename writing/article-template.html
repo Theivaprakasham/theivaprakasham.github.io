@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Article Template | Theivaprakasham Hari</title>
+  <meta name="description" content="Starter HTML template for future blog posts and tutorials by Theivaprakasham Hari.">
+  <meta name="theme-color" content="#102720">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="canonical" href="https://theivaprakasham.github.io/writing/article-template.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Article Template | Theivaprakasham Hari">
+  <meta property="og:description" content="Starter template for technical tutorials and research notes.">
+  <meta property="og:image" content="https://theivaprakasham.github.io/assets/theivaprakasham-hari.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261130">
+  <link rel="expect" href="#main-lead" blocking="render">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Tutorial & Blog Post Template",
+    "author": {
+      "@type": "Person",
+      "name": "Theivaprakasham Hari",
+      "url": "https://theivaprakasham.github.io/"
+    },
+    "datePublished": "2026-11-30"
+  }
+  </script>
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">THEIVAPRAKASHAM HARI<small>Applied AI Researcher · Naturalist · Maker</small></a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../research.html">Research</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../publications.html">Publications</a></li>
+          <li><a href="../writing.html" aria-current="page">Writing</a></li>
+          <li><a href="../interests.html">Interests</a></li>
+          <li><a href="../recognition.html">Recognition</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header id="main-lead" class="pagehead">
+      <div class="wrap article-shell">
+        <div class="eyebrow">Tutorial Template · 6 min read</div>
+        <h1>Starter page for future blogs &amp; tutorials.</h1>
+        <p>Copy this file inside <code>writing/</code>, update the title, description, canonical URL, and sections, and link it from <code>writing.html</code>.</p>
+      </div>
+    </header>
+
+    <article class="section">
+      <div class="wrap article-shell article-body">
+        <p><a class="textlink" href="../writing.html">← Back to Writing &amp; Tutorials</a></p>
+
+        <h2>1. Why this problem matters</h2>
+        <p>Begin with the real question you ran into, whether that is testing zero-shot time-series models during an event surge or keeping a species classifier fast on CPU.</p>
+
+        <div class="callout-box">
+          <strong>Main idea</strong> Put the practical rule of thumb or key finding here so readers can spot it quickly.
+        </div>
+
+        <h2>2. Small working example</h2>
+        <p>Keep code snippets short, clear, and easy to copy and test.</p>
+
+        <pre><code>error = y_true - y_pred
+under_mask = (error &gt; 0) &amp; (y_true &gt;= peak_threshold)
+weight = 1.0 + alpha * under_mask
+loss = (weight * (error ** 2)).mean()</code></pre>
+
+        <h2>3. Practical notes</h2>
+        <ul>
+          <li>State dataset resolution, forecast horizon, and evaluation metrics up front.</li>
+          <li>Compare against simple baselines like Seasonal Naive, LightGBM, and CatBoost.</li>
+          <li>Link to the paper, Hugging Face demo, or GitHub repository.</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <div class="eyebrow">Get in touch</div>
+          <h2>Let’s connect.</h2>
+          <div class="footer-contact">
+            <a class="textlink" href="mailto:theivaprakasham@gmail.com">theivaprakasham@gmail.com ↗</a>
+            <button type="button" class="button ghost-light" data-copy="theivaprakasham@gmail.com">Copy email</button>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <a href="https://www.linkedin.com/in/theivaprakasham" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://scholar.google.com/citations?user=qVr1HmcAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
+          <a href="https://orcid.org/0000-0002-0603-8830" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
+          <a href="https://github.com/Theivaprakasham" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://huggingface.co/Theivaprakasham" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a>
+          <a href="https://www.inaturalist.org/users/theivaprakashamhari" target="_blank" rel="noopener noreferrer">iNaturalist ↗</a>
+        </div>
+      </div>
+      <div class="footnote">
+        <span>© 2026 Theivaprakasham Hari · Delft &amp; Coimbatore</span>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="../site.js?v=20261209"></script>
+  <script defer src="../butterfly.js?v=20261130"></script>
+</body>
+</html>
